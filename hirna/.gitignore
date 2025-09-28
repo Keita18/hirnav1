@@ -11,4 +11,7 @@ node_modules/
 # Editor/OS
 .DS_Store
 .idea/
-.vscode/
+.vscode//node_modules
+/.next
+/out
+
