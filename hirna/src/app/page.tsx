@@ -22,7 +22,7 @@ export default function HomePage() {
               <p className="mt-4 text-slate-700 max-w-xl">Find opportunities, book coaches, and access programs that move your career forward.</p>
               <div className="mt-6 flex gap-3">
                 <Link href="/dashboard"><Button>Get started</Button></Link>
-                <Button variant="secondary">Explore offers</Button>
+                <Link href="/offers"><Button variant="secondary">Explore offers</Button></Link>
               </div>
             </div>
             <div className="grid grid-cols-2 gap-4">
