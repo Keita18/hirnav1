@@ -14,7 +14,7 @@ export default function HomePage() {
         <section className="bg-gradient-to-b from-white to-slate-300/20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
             <div>
-              <h1 className="text-4xl sm:text-5xl font-semibold text-indigo-900 leading-tight">
+              <h1 className="font-display text-4xl sm:text-5xl text-indigo-900 leading-tight tracking-tight">
                 From learning to landing the role —
                 <span className="text-copper-600"> Hirna </span>
                 guides every step.

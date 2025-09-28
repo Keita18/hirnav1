@@ -1,8 +1,9 @@
-import './globals.css';
+import '../styles/globals.css';
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
+import { Inter, DM_Serif_Display } from 'next/font/google';
 
-const inter = Inter({ subsets: ['latin'] });
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
+const dmSerif = DM_Serif_Display({ subsets: ['latin'], weight: '400', variable: '--font-display' });
 
 export const metadata: Metadata = {
   title: 'HIRNA',
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body className={inter.className + ' bg-bg text-ink antialiased'}>{children}</body>
+      <body className={`${inter.variable} ${dmSerif.variable} bg-bg text-ink antialiased font-sans`}>{children}</body>
     </html>
   );
 }
