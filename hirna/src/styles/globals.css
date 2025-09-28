@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --indigo-900: #1C1A3A;
+  --indigo-700: #2A2857;
+  --copper-600: #C77B3D;
+  --copper-700: #A7632F;
+  --slate-700: #374151;
+  --slate-500: #6B7280;
+  --slate-300: #D1D5DB;
+  --bg: #F8FAFC;
+  --ink: #0B0C10;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.focus-ring:focus {
+  outline: 2px solid var(--copper-600);
+  outline-offset: 2px;
+}
