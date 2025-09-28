@@ -1,0 +1,14 @@
+# Next.js
+.next/
+out/
+# Env
+.env*
+# Node
+node_modules/
+# Tooling
+.turbo/
+.vercel/
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/
