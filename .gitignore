@@ -1,0 +1,13 @@
+# HIRNA project ignores
+/hirna/node_modules/
+/hirna/.next/
+/hirna/.turbo/
+/hirna/out/
+/hirna/.vercel/
+/hirna/.env*
+/hirna/cache/
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
